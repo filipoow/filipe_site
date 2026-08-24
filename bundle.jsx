@@ -800,9 +800,17 @@ function Footer({ t }) {
   );
 }
 
+function detectLang() {
+  const langs = navigator.languages || [navigator.language || "pt"];
+  return langs.some(l => l.toLowerCase().startsWith("pt")) ? "pt" : "en";
+}
+
 function App() {
-  const [lang, setLang] = useS(() => localStorage.getItem("fm_lang") || "pt");
-  useE(() => { localStorage.setItem("fm_lang", lang); }, [lang]);
+  const [lang, setLang] = useS(() => localStorage.getItem("fm_lang") || detectLang());
+  useE(() => {
+    localStorage.setItem("fm_lang", lang);
+    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  }, [lang]);
 
   useE(() => {
     const nodes = () => Array.from(document.querySelectorAll("[data-rv],[data-rvi]"));
