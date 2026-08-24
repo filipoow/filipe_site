@@ -2,7 +2,7 @@
 
 > Senior Analytics Engineer at Omie and co-founder of Filka Studio. Based in São Paulo, Brazil. Works across data engineering and software development: data platforms, machine learning models, generative AI systems and full-stack applications in production.
 
-Website: https://filipoow.github.io/filipe.martins-dev/
+Website: https://filipemartins.tech/
 Email: fmartins.nascimento@outlook.com
 LinkedIn: https://linkedin.com/in/filipoow
 GitHub: https://github.com/filipoow

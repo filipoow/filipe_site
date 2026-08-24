@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /obrigado.html
 
-Sitemap: https://filipoow.github.io/filipe.martins-dev/sitemap.xml
+Sitemap: https://filipemartins.tech/sitemap.xml
